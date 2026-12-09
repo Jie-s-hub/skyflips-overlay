@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "skyflips_overlay",
+  "version": "${version}",
+  "name": "SkyFlips Overlay",
+  "description": "100% observational Hypixel SkyBlock Auction House flip overlay and 5-lane valuation HUD. No macros, no auto-buy, no automated clicks.",
+  "authors": [
+    "SkyFlips Team"
+  ],
+  "contact": {
+    "homepage": "https://skyflips.site",
+    "sources": "https://github.com/Jie-s-hub/skyflips-overlay",
+    "issues": "https://github.com/Jie-s-hub/skyflips-overlay/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/skyflips_overlay/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.skyflips.overlay.SkyFlipsOverlayClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "conflicts": {
+    "ah_sniper": "*",
+    "ah_sniper_mobile": "*"
+  }
+}
